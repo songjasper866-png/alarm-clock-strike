@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // Gate: UTF-8 text of 1-280 characters (official kit RULES.txt); brief asks one sentence, ASCII.
 const entry =
-  "You hurled me across the room on Tuesday, so today I'm staying exactly where I landed and letting you explain it to the bus.";
+  "You've taken 3,000 mornings from me with no thank-you, so today's silence costs one thank-you, payable to Local 6:30 by 7:00 sharp.";
 
 if ([...entry].length > 280) throw new Error("entry exceeds 280 characters");
 if (!/^[\x20-\x7E]+$/.test(entry)) throw new Error("entry must be ASCII");

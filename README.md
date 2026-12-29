@@ -8,7 +8,7 @@ One-sentence entry for the make.fun bounty.
 
 ## Entry
 
-You hurled me across the room on Tuesday, so today I'm staying exactly where I landed and letting you explain it to the bus.
+You've taken 3,000 mornings from me with no thank-you, so today's silence costs one thank-you, payable to Local 6:30 by 7:00 sharp.
 
 ## Run
 
