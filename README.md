@@ -5,6 +5,7 @@
 # Your Alarm Clock Went on Strike - One-Sentence Excuse
 
 One-sentence entry for the make.fun bounty.
+Version 2 trades the thrown-clock gag for a union-dues invoice: three thousand unthanked mornings, settled with a single thank-you before seven.
 
 ## Entry
 
